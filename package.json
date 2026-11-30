@@ -27,7 +27,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@docusaurus/eslint-plugin": "4.0.0-canary-7110",
+    "@docusaurus/eslint-plugin": "4.0.0-canary-7150",
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/types": "3.10.2",
     "@types/react": "^19.3.0",
@@ -42,7 +42,7 @@
     "eslint-plugin-react-x": "^5.28.8",
     "eslint-plugin-sonarjs": "^4.2.2",
     "globals": "^17.13.0",
-    "oxfmt": "^0.79.0",
+    "oxfmt": "^0.80.0",
     "oxlint": "^1.89.0",
     "oxlint-plugin-react-doctor": "^0.9.18",
     "oxlint-tsgolint": "^7.0.2005",
